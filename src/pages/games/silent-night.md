@@ -6,7 +6,7 @@ banner: /images/silent-night-banner.png
 downloadUrls: ["https://scario88.itch.io/silent-night"]
 relatedLinks: []
 status: "draft"
-releasedDate: 2026
+releasedDate: 2025
 showOnHomePage: false
 icon: ""
 ---

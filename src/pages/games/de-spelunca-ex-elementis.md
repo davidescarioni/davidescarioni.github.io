@@ -7,7 +7,7 @@ downloadUrls: ["https://scario88.itch.io/de-spelunca-ex-elementis"]
 relatedLinks: []
 status: "draft"
 releasedDate: 2019
-showOnHomePage: true
+showOnHomePage: false
 icon: ""
 ---
 
