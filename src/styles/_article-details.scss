@@ -38,4 +38,16 @@
 			border-radius: 0;
 		}
 	}
+
+	blockquote {
+		margin-block: 1rem;
+		margin-inline: 0;
+		padding: 1rem;
+		border-left: 4px solid var(--color-primary);
+		background-color: var(--light-gray);
+
+		p {
+			margin: 0;
+		}
+	}
 }
