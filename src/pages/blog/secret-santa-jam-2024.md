@@ -36,7 +36,7 @@ Ma cosa sarebbe la _Secret Santa Jam_ senza una sana dose di magia, colpi di sce
 
 Un utente (jak di denari) aveva consegnato una letterina e glie ne era stata affidata una, cioè quella di [Nannasaurus Rex](https://noemifrulio.itch.io) e del suo amico [JSmash Salted](https://jsmash-salted.itch.io). Purtroppo il suo pc è stato colpito da svariati problemi (nemmeno Carcallo, _colui che sa tutto_, è riuscito ad aiutarlo). C'era quindi il problema che il gioco della letterina che gli era stata affidata non sarebbe stato consegnato, lasciando due utenti senza regalo proprio alla jam di Natale!
 
-Così ho prontamente contattato Cocca Natale (l'utente che si è occupata dello smistamento pacchetti e letterine) per propormi di sviluppare il gioco mancante oltre al mio, ma, sorpresa sorpresa, anche [MyMadnessWorks](https://mymadnessworks.itch.io) (Mad, da ora in avanti) si era proposto di fare altrettanto! Quindi, carichissimi, riceviamo la letterina in questione:
+Così ho prontamente contattato Cocca Natale (l'utente che si è occupata dello smistamento pacchetti e letterine) per propormi di sviluppare il gioco mancante oltre al mio, ma, sorpresa sorpresa, anche [MyMadness Works](https://mymadnessworks.itch.io) (Mad, da ora in avanti) si era proposto di fare altrettanto! Quindi, carichissimi, riceviamo la letterina in questione:
 
 ![Letterina di Nanna e JSmash](../../assets/letterina-nanna-jsmash.jpg)
 

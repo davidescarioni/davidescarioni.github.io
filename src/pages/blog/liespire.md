@@ -8,13 +8,13 @@ tags: ["gmi", "videogames"]
 
 ![LIESPIRE banner](../../assets/liespire-banner.png)
 
-Puntuale come ogni Halloween, anche quest'anno MyMadness Works sul Discord di GameMaker Italia ha proposto la TerrorOttobre, una jam spooky / horror con un tema da seguire: quello di questa edizione era **INGANNO**.
+Puntuale come ogni Halloween, anche quest'anno [MyMadness Works](https://www.mymadnessworks.com) sul Discord di [GameMaker Italia](https://gamemakeritalia.it/) ha proposto la TerrorOttobre, una jam spooky / horror con un tema da seguire: quello di questa edizione era **INGANNO**.
 
 Non era mia intenzione partecipare, però poi, dal nulla, ho pensato che un bel gioco di carte in cui nascondere le vere intenzioni all'avversario poteva essere una bella idea, quindi....
 
 ## Comincio a prototipare
 
-Ho voluto fare un esperimento: dato che in ufficio mi chiedono sempre più di **affidarmi a ChatGPT** per lo sviluppo software ma io continuo ad avere riserve a riguardo, ho deciso di usare questo progetto per fare Vibe Coding, cioè lasciare l'IA a sviluppare e scrivere solo PROMPT. Se inizialmente il tutto sembrava andare correttamente (ho scelto per provare appunto un gioco nel quale potenzialmente mi poteva bastare un singolo oggetto), pian pianino l'IA ha perso il contesto e **ha cominciato a non azzeccarne più una**.
+Ho voluto fare un esperimento: dato che in ufficio mi chiedono sempre più di **affidarmi a ChatGPT** per lo sviluppo software ma io continuo ad avere riserve a riguardo, ho deciso di usare questo progetto per fare **Vibe Coding**, cioè lasciare l'IA a sviluppare e scrivere solo PROMPT. Se inizialmente il tutto sembrava andare correttamente (ho scelto per provare appunto un gioco nel quale potenzialmente mi poteva bastare un singolo oggetto), pian pianino l'IA ha perso il contesto e **ha cominciato a non azzeccarne più una**.
 Nel mentre ho mandato dei vocali a **Giovanni** (il ragazzo che [sono andato a trovare in Norvegia qualche mese fa](/blog/norvegia/)) dato che è appassionato di giochi da tavolo, e mi ha un po' smontato la mia idea.
 
 ...Idea che non vi ho ancora raccontato:

@@ -11,7 +11,9 @@
 
 @import "@fontsource/maple-mono/400.css";
 @import "@fontsource/maple-mono/400-italic.css";
+@import "@fontsource/maple-mono/700.css";
 @import "@fontsource/instrument-sans/400.css";
+@import "@fontsource/instrument-sans/700.css";
 
 :root {
 	--color-primary: #bd3b9a;
@@ -125,4 +127,3 @@ p {
 	flex-direction: column;
 	gap: 32px;
 }
-
