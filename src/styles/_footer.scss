@@ -4,23 +4,26 @@
 	margin-top: auto;
 	padding: 8px 12px;
 	display: flex;
-	justify-content: space-between;
+	justify-content: center;
 	align-items: center;
 
-	&__content-right {
+	&__content {
 		display: flex;
-		justify-content: center;
-		align-items: center;
-		gap: 1em;
+		gap: 1rem;
+	}
+
+	&__link {
+		display: flex;
+		padding-block: 1rem;
 	}
 
 	.icon {
-		max-width: 1.1em;
-		max-height: 1.1em;
-        transition: color .25s ease-in-out;
+		max-width: 24px;
+		max-height: 24px;
+		transition: color 0.25s ease-in-out;
 
-        &:hover {
-            color: var(--color-primary);
-        }
+		&:hover {
+			color: var(--color-primary);
+		}
 	}
 }

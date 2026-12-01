@@ -18,14 +18,7 @@ const links = [
 ---
 
 <footer class="footer">
-	<div class="footer__content-left">
-		<p>
-			Sviluppato con <a href="https://astro.build" target="_blank" rel="noopener noreferrer"
-				>Astro</a
-			>
-		</p>
-	</div>
-	<div class="footer__content-right">
+	<div class="footer__content">
 		{
 			links.map((link) => (
 				<a
@@ -33,6 +26,7 @@ const links = [
 					target="_blank"
 					title={`Guarda il mio profilo su ${link.label}`}
 					rel="noopener noreferrer"
+					class="footer__link"
 				>
 					<Icon name={link.label.toLowerCase()} />
 				</a>
