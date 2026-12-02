@@ -16,6 +16,8 @@ Poi è uscito [un nuovo Zelda](https://www.nintendo.com/it-it/Giochi/Giochi-per-
 
 Poi arriva un ex collega, Alessio, che mi fa notare gli sconti di Aliexpress. Quando mi sarebbe ricapitato di acquistarla a 340€? Eh niente, quindi eccoci qua con le mie prime impressioni sulla mia **Nintendo Switch 2**
 
+![Una Nintendo Switch 2 con i due joycon scollegati che mostra il menu iniziale della console stessa](../../assets/nintendo-switch-2.jpg)
+
 ## Prime impressioni
 
 Nonostante abbia giocato pochissimo nei quasi 10 giorni in cui la possiedo, e abbia provato solo le demo di [Castlevania: Belmont's Curse](https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Castlevania-Belmont-s-Curse-3147431.html) (bello, ma decisamente non ottimizzato per questa console) e [Star Fox](https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Star-Fox-3094728.html) (non è proprio il mio genere) e l'abbia usata per giocare "seriamente" solo a [Lego Horizon Adventures](https://www.lego.com/it-it/categories/games/horizon-adventures) voglio comunque segnarmi le prime impressioni di utilizzo:
