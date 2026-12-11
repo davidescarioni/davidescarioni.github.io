@@ -55,6 +55,15 @@
 		margin-block: 1.75em;
 	}
 
+	p,
+	li {
+		code {
+			background: var(--code-block-background);
+			padding-inline: 0.25em;
+			font-size: 0.8rem;
+		}
+	}
+
 	img {
 		display: block;
 		max-width: 100%;
